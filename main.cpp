@@ -6,6 +6,38 @@ void print() { cout << "ali"; }
 
 int sum(int a, int b) { return a + b; }
 
+// You can always increase the size of a vector
+void explainVector() {
+    vector<int> v;
+    v.push_back(10);
+    // Similar to push back, dynamically increases the size, it's faster than push back
+    v.emplace_back(20);
+    v.emplace_back(30);
+
+    vector<pair<int, int>> vec;
+    vec.push_back({1, 2});
+    vec.emplace_back(3, 4);
+
+    vector<int> vec_filled(5, 100);
+
+    // for (int i : vec_filled)
+    //     cout << i << " ";
+
+    // v.begin is the memory address
+    vector<int>::iterator it = v.begin();
+    // shifting the memory to the next contiguous location
+    it++;
+    // to access the value in memory you have to destructure it with *
+    cout << *(it) << " ";
+
+    vector<int>::iterator it_end = v.end();
+    cout << *(it_end) << " ";
+
+    for (auto it : v) {
+        cout << it << " ";
+    }
+}
+
 void explainPair() {
     pair<int, pair<int, int>> p = {1, {3, 4}};
     cout << p.first << " " << p.second.first << " " << p.second.second << endl;
@@ -18,6 +50,6 @@ void explainPair() {
 }
 
 int main() {
-    explainPair();
+    explainVector();
     return 0;
 }
