@@ -1,5 +1,6 @@
 #include <bits/stdc++.h>
 
+#include <algorithm>
 #include <queue>
 
 using namespace std;
@@ -218,7 +219,35 @@ void explainMultimap() {
 void explainUnorderedMap() {
 }
 
+void explainAlgorithms() {
+    vector<int> v;
+    v.push_back(10);
+    v.emplace_back(80);
+    v.emplace_back(20);
+    v.emplace_back(40);
+
+    sort(v.begin(), v.end());
+    for (auto it : v) {
+        cout << it << " ";
+    }
+    // To sort in descending order, simply write greater<int> as third parameter
+    sort(v.begin(), v.end(), greater<int>());
+    for (auto it : v) {
+        cout << it << " ";
+    }
+
+    string s = "123";
+    sort(s.begin(), s.end());
+
+    do {
+        cout << s << endl;
+    } while (next_permutation(s.begin(), s.end()));
+
+    int maxElement = *max_element(v.begin(), v.end());
+    cout << "Max element: " << maxElement;
+}
+
 int main() {
-    explainMap();
+    explainAlgorithms();
     return 0;
 }
