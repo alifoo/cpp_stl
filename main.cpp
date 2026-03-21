@@ -58,6 +58,14 @@ void explainVector() {
     cout << "vector size: " << v.size() << endl;
 }
 
+void explainList() {
+    list<int> ls;
+
+    ls.push_back(2);
+    ls.emplace_back(4);
+    ls.push_front(5);
+}
+
 void explainPair() {
     pair<int, pair<int, int>> p = {1, {3, 4}};
     cout << p.first << " " << p.second.first << " " << p.second.second << endl;
