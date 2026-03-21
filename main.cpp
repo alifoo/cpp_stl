@@ -13,6 +13,7 @@ void explainVector() {
     // Similar to push back, dynamically increases the size, it's faster than push back
     v.emplace_back(20);
     v.emplace_back(30);
+    v.emplace_back(40);
 
     vector<pair<int, int>> vec;
     vec.push_back({1, 2});
@@ -36,6 +37,25 @@ void explainVector() {
     for (auto it : v) {
         cout << it << " ";
     }
+
+    v.erase(v.begin() + 1);
+
+    cout << endl;
+
+    for (auto it : v) {
+        cout << it << " ";
+    }
+    // Inserting in vector
+    v.insert(v.begin(), 300);
+    v.insert(v.begin() + 1, 2, 10);
+
+    cout << endl;
+
+    for (auto it : v) {
+        cout << it << " ";
+    }
+
+    cout << "vector size: " << v.size() << endl;
 }
 
 void explainPair() {
