@@ -169,7 +169,26 @@ void explainSet() {
     cout << "count of value 4: " << cnt << endl;
 }
 
+// Same as set but allows duplicates
+void explainMultiset() {
+    multiset<int> ms;
+    ms.insert(1);
+    ms.insert(1);
+    ms.insert(1);
+    ms.insert(2);
+
+    cout << "Set elements before erasing: ";
+    for (auto it : ms) {
+        cout << it << " ";
+    }
+    ms.erase(1);
+    cout << "Set elements after erasing: ";
+    for (auto it : ms) {
+        cout << it << " ";
+    }
+}
+
 int main() {
-    explainSet();
+    explainMultiset();
     return 0;
 }
