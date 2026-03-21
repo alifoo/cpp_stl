@@ -1,5 +1,7 @@
 #include <bits/stdc++.h>
 
+#include <queue>
+
 using namespace std;
 
 void print() { cout << "ali"; }
@@ -116,14 +118,39 @@ void explainQueue() {
 
     q.back() += 5;
 
-    cout << q.back();
-    cout << q.front();
+    cout << q.back() << endl;
+    cout << q.front() << endl;
 
     q.pop();
-    cout << q.front();
+    cout << q.front() << endl;
+}
+
+void explainPQ() {
+    // Max Heap
+    priority_queue<int> pq;
+
+    pq.push(5);
+    pq.push(200);
+    pq.push(8);
+    pq.push(10);
+
+    cout << pq.top() << endl;
+
+    pq.pop();
+
+    cout << pq.top() << endl;
+
+    // Minimum Heap
+    priority_queue<int, vector<int>, greater<int>> pqq;
+    pqq.push(5);
+    pqq.push(2);
+    pqq.push(8);
+    pqq.emplace(10);
+
+    cout << pqq.top() << endl;
 }
 
 int main() {
-    explainStack();
+    explainPQ();
     return 0;
 }
