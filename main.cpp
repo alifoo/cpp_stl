@@ -150,7 +150,26 @@ void explainPQ() {
     cout << pqq.top() << endl;
 }
 
+// Everything in a set is ordered and unique
+// A tree is maintained inside of it
+void explainSet() {
+    set<int> st;
+    st.insert(1);
+    st.emplace(2);
+    st.emplace(2);  // does not insert again.
+    st.insert(4);
+
+    // Returns an iterator which points to this tree address
+    auto it = st.find(3);
+    auto empty_it = st.find(6);  // if an element does not exist, the iterator is going to point to the st.end()
+
+    st.erase(5);  // erases maintaining the sorted order
+    int cnt = st.count(1);
+
+    cout << "count of value 4: " << cnt << endl;
+}
+
 int main() {
-    explainPQ();
+    explainSet();
     return 0;
 }
