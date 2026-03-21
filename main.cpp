@@ -188,7 +188,37 @@ void explainMultiset() {
     }
 }
 
+// Same as set but it's unordered. It's faster than sorted set but ocasionally goes to O(n)
+void explainUSet() {
+    unordered_set<int> st;
+}
+
+// Key value pair. Key is unique and can be any type.
+// It stores in sorted order
+void explainMap() {
+    map<int, int> mpp;
+    // map<int, pair<int, int>> mpp;
+    // map< pair<int, int>, int> mpp;
+
+    mpp[1] = 2;
+    // mpp.emplace({3, 1});
+    mpp.insert({2, 4});
+
+    for (auto it : mpp) {
+        cout << it.first << " " << it.second << endl;
+    }
+}
+
+// Can store multiple keys
+// Cannot use mp[key]
+void explainMultimap() {
+}
+
+// Same as map but unordered (slightly faster)
+void explainUnorderedMap() {
+}
+
 int main() {
-    explainMultiset();
+    explainMap();
     return 0;
 }
