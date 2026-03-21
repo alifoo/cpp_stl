@@ -107,6 +107,22 @@ void explainStack() {
     st.swap(st2);
 }
 
+void explainQueue() {
+    queue<int> q;
+    q.push(1);
+    q.push(2);
+    q.push(30);
+    q.emplace(400);
+
+    q.back() += 5;
+
+    cout << q.back();
+    cout << q.front();
+
+    q.pop();
+    cout << q.front();
+}
+
 int main() {
     explainStack();
     return 0;
