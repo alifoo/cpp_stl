@@ -86,11 +86,28 @@ void explainDeque() {
 
     dq.pop_back();
     dq.pop_front();
-    dq.back();
-    dq.front();
+    cout << dq.back();
+    cout << dq.front();
+}
+
+void explainStack() {
+    stack<int> st;
+    st.push(1);
+    st.push(2);
+    st.emplace(5);
+
+    cout << "top of the stack: " << st.top() << endl;
+
+    st.pop();
+    cout << "top of the stack after pop: " << st.top() << endl;
+
+    cout << st.empty();
+
+    stack<int> st2;
+    st.swap(st2);
 }
 
 int main() {
-    explainVector();
+    explainStack();
     return 0;
 }
